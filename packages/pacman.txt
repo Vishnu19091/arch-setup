@@ -32,3 +32,5 @@ sudo
 tmux
 tree
 vim
+mariadb
+mariadb-clients

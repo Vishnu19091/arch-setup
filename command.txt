@@ -1,0 +1,7 @@
+drwxr-xr-x    - vishnu 14 Dec 11:08 .git
+.rw-r--r--    0 vishnu 14 Dec 11:50 command.txt
+drwxr-xr-x    - vishnu 10 Sep 12:10 configs
+.rwxr-xr-x 2.1k vishnu 14 Dec 11:18 install.sh
+drwxr-xr-x    - vishnu 10 Sep 10:57 packages
+.rw-r--r--   61 vishnu 10 Sep 12:24 README.md
+drwxr-xr-x    - vishnu 10 Sep 10:57 scripts

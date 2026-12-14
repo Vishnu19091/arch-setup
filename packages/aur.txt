@@ -27,3 +27,4 @@ wlogout
 wlogout-debug
 yay-bin
 yay-bin-debug
+intellij-idea-community-edition
