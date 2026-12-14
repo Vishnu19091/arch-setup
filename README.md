@@ -69,7 +69,7 @@ Additional desktop utilities, applications, fonts, and themes are maintained in 
 Clone the repository:
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/Vishnu19091/arch-setup.git
 ```
 
 Navigate into the project directory:
